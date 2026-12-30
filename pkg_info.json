@@ -1,0 +1,8 @@
+{
+  "filename": "hgu95e.db_3.13.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "hgu95e.db",
+  "source_ver": "src/contrib/hgu95e.db_3.13.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/hgu95e.db_3.13.0.tar.gz",
+  "version": "3.13.0"
+}
